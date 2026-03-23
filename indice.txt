@@ -1,4 +1,6 @@
-Capitulo 1: Introduccion a Git
-Capitulo 2: Flujo de trabajo basico
+Capitulo 1:\documentclass[a4paper,12pt]{article}
+
+% PREÁMBULO
+co
 Capitulo 3: Gestion de trabajo basico
 Capitulo 4: Repositorios remotos
